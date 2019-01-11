@@ -2,7 +2,7 @@
 
 *(This is an ongoing place to put notes as I think of them.)*
 
-- Source `report/make-geostat.R`. This creates the geostatistical index fits. This should be integrated more elegant way in the long term.
+- Source `report/make-geostat.R`. This creates the geostatistical index fits. This should be integrated more elegantly in the long term.
 
 - Source `report/make.R`. This should be pulled out into functions eventually.
 
