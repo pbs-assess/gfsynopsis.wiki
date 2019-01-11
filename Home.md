@@ -1,3 +1,5 @@
+# Steps to regenerate the report
+
 - Source `report/make-geostat.R`. This creates the geostatistical index fits. This should be integrated more elegant way in the long term.
 
 - Source `report/make.R`. This should be pulled out into functions eventually.
