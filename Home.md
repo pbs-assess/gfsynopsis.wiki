@@ -6,7 +6,7 @@
 
 - Update all year limits as desired in `R/make-pages.R`. This should be pulled out into arguments.
 
-- Install a current version of gfplot and the updated version of the gfsynopsis package.
+- Install your updated version of gfsynopsis and current versions of gfplot, sdmTMB, and csasdown.
 
 - Source `report/make.R`. This should be pulled out into functions.
 
