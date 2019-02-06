@@ -4,11 +4,11 @@
 
 - Start from a fresh clone of the repository (or carefully remove all cached folders and files).
 
-- Update all year limits as desired in `R/make-pages.R`. This should be pulled out into arguments.
+- Update all year limits as desired in `R/make-pages.R`. This should be pulled out into arguments. 
 
 - Install your updated version of gfsynopsis and current versions of gfplot, sdmTMB, and csasdown.
 
-- Source `report/make.R`. This should be pulled out into functions.
+- Source `report/make.R`. This should be pulled out into functions. You may want to work your way through the file line by line. Some parts of it will take a long time for a fresh document generation. For example, the data caching, CPUE model fitting, geostatistical survey model fitting, and even the figure page generation will all take a while.
 
 ## Notes
 
