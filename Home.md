@@ -4,7 +4,11 @@
 
 - Start from a fresh clone of the repository (or carefully remove all cached folders and files).
 
-- Source `report/make.R`. This should be pulled out into functions eventually.
+- Update all year limits as desired in `R/make-pages.R`. This should be pulled out into arguments.
+
+- Install current versions of gfplot and your updated gfsynopsis package.
+
+- Source `report/make.R`. This should be pulled out into functions.
 
 ## Notes
 
