@@ -2,11 +2,9 @@
 
 *(This is an ongoing place to put notes as I think of them.)*
 
-- Source `report/make-geostat.R`. This creates the geostatistical index fits. This should be integrated more elegantly in the long term.
+- Start from a fresh clone of the repository (or carefully remove all cached folders and files).
 
 - Source `report/make.R`. This should be pulled out into functions eventually.
-
-- Update table of other surveys in survey index appendix: Run get-other-surveys.sql in gfplot/inst/sql and save as other-surveys.csv in gfplot/inst/extdata.
 
 ## Notes
 
