@@ -16,6 +16,6 @@
 
 The CPUE GLMM models will take a long time to fit. I sometimes encountered memory issues with parallel processing. As a result, I tend to run all the species pages in multiple R sessions. You can do this by setting `N <- 1:10` to, for example, just run the first 10 species when sourcing `report/make.R`. If you look in `makefile` in the root folder you'll see an example of how I do this.
 
-## How do I update a stock assessment on one of the species pages?
+## How do I update a stock assessment for one of the species pages?
 
 See this commit as an example: https://github.com/pbs-assess/gfsynopsis/commit/d2a6addd831131e3df8340c913341e4e94eecec0
