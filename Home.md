@@ -18,4 +18,4 @@ The CPUE GLMM models will take a long time to fit. I sometimes encountered memor
 
 ## How do I update a stock assessment for one of the species pages?
 
-See this commit as an example: https://github.com/pbs-assess/gfsynopsis/commit/d2a6addd831131e3df8340c913341e4e94eecec0
+See [this commit](https://github.com/pbs-assess/gfsynopsis/commit/d2a6addd831131e3df8340c913341e4e94eecec0) as an example. The next time `report/make.R` is run the file `report/report-rmd/plot-pages.Rmd` will get updated.
